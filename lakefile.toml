@@ -1,0 +1,14 @@
+name = "plister"
+version = "0.1.0"
+defaultTargets = ["Plister", "Plister.Proofs"]
+testDriver = "plister_tests"
+
+[[lean_lib]]
+name = "Plister"
+
+[[lean_exe]]
+name = "plister_tests"
+root = "Tests.Main"
+
+[[lean_lib]]
+name = "Tests"
