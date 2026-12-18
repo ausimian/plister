@@ -1,5 +1,9 @@
-import Std.Data.HashMap
-import Plister.Error
+module
+
+public import Std.Data.HashMap
+public import Plister.Error
+
+public section
 
 namespace Plister
 

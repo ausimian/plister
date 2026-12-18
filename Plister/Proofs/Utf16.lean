@@ -1,4 +1,9 @@
-import Plister.Internal.Utf16
+module
+
+public import Plister.Internal.Utf16
+import all Plister.Internal.Utf16
+
+public section
 
 namespace Plister.Proofs
 

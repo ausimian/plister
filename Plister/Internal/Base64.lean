@@ -1,4 +1,8 @@
-import Plister.Error
+module
+
+public import Plister.Error
+
+public section
 
 namespace Plister.Internal.Base64
 

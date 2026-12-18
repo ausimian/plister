@@ -1,5 +1,9 @@
-import Plister
-import Tests.Harness
+module
+
+public import Plister
+public import Tests.Harness
+
+public section
 
 namespace Tests.XmlTests
 

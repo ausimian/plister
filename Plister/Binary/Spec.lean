@@ -1,3 +1,7 @@
+module
+
+public section
+
 namespace Plister.Binary
 
 /-- 8-byte magic header for Apple binary property list format v00 (`"bplist00"`). -/

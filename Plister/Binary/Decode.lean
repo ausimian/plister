@@ -1,9 +1,13 @@
-import Plister.Error
-import Plister.Value
-import Plister.Binary.Spec
-import Plister.Internal.Cursor
-import Plister.Internal.Bytes
-import Plister.Internal.Utf16
+module
+
+public import Plister.Error
+public import Plister.Value
+public import Plister.Binary.Spec
+public import Plister.Internal.Cursor
+public import Plister.Internal.Bytes
+public import Plister.Internal.Utf16
+
+public section
 
 namespace Plister.Binary
 

@@ -5,6 +5,9 @@ testDriver = "plister_tests"
 
 [[lean_lib]]
 name = "Plister"
+# Under the module system, the interpreter runs imported definitions only as native code,
+# so `#eval` in a dependent module needs these precompiled.
+precompileModules = true
 
 [[lean_exe]]
 name = "plister_tests"

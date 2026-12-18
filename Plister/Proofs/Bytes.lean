@@ -1,4 +1,9 @@
-import Plister.Internal.Bytes
+module
+
+public import Plister.Internal.Bytes
+import all Plister.Internal.Bytes
+
+public section
 
 namespace Plister.Proofs
 

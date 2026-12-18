@@ -1,5 +1,9 @@
-import Plister.Error
-import Plister.Internal.Bytes
+module
+
+public import Plister.Error
+public import Plister.Internal.Bytes
+
+public section
 
 namespace Plister.Internal.Utf16
 

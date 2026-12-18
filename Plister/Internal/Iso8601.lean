@@ -1,5 +1,9 @@
-import Plister.Error
-import Plister.Value
+module
+
+public import Plister.Error
+public import Plister.Value
+
+public section
 
 namespace Plister.Internal.Iso8601
 

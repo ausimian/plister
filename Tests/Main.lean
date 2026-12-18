@@ -1,9 +1,13 @@
-import Tests.Harness
-import Tests.BinaryTests
-import Tests.XmlTests
-import Tests.ClassAndDslTests
-import Tests.PropertyTests
-import Tests.PlutilDiff
+module
+
+public import Tests.Harness
+public import Tests.BinaryTests
+public import Tests.XmlTests
+public import Tests.ClassAndDslTests
+public import Tests.PropertyTests
+public import Tests.PlutilDiff
+
+public section
 
 def main : IO UInt32 := do
   let runAll : StateT Tests.TestRunner IO Unit := do
