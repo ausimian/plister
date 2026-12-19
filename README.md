@@ -38,10 +38,10 @@ def sample : Plist := plist% {
   tags: ["lean4", "plist"]
 }
 
--- Encode & auto-detect decode
-#eval do
-  let bin ← encodeBinary sample
-  let decoded ← decode bin
+-- Encode & auto-detect decode (the codecs have distinct error types, so unify them as strings)
+#eval show Except String Bool from do
+  let bin ← (encodeBinary sample).mapError toString
+  let decoded ← (decode bin).mapError toString
   pure (decoded == sample)
 ```
 
