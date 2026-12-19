@@ -1,4 +1,9 @@
-import Plister.Internal.Base64
+module
+
+public import Plister.Internal.Base64
+import all Plister.Internal.Base64
+
+public section
 
 namespace Plister.Proofs
 

@@ -1,5 +1,9 @@
-import Lean
-import Plister.Class
+module
+
+public import Lean
+public import Plister.Class
+
+public section
 
 namespace Plister.Deriving
 

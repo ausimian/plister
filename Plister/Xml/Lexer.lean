@@ -1,5 +1,9 @@
-import Plister.Error
-import Plister.Internal.Cursor
+module
+
+public import Plister.Error
+public import Plister.Internal.Cursor
+
+public section
 
 namespace Plister.Xml
 

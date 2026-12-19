@@ -1,6 +1,10 @@
-import Std.Data.HashMap
-import Plister.Error
-import Plister.Value
+module
+
+public import Std.Data.HashMap
+public import Plister.Error
+public import Plister.Value
+
+public section
 
 namespace Plister
 
@@ -77,7 +81,9 @@ instance : FromPlist Nat where
         else .error (.invalidValue "Nat" s!"expected non-negative integer, got {v}")
     | other => .error (.typeMismatch "integer" other.typeName)
 
-private def decodeBoundedInt (ctx : String) (lo hi : Int) : Plist → Except DecodeError Int
+/-- Decode an integer within `[lo, hi]`. Public only because the bounded-integer `FromPlist`
+instances below expose their bodies under the module system. -/
+def decodeBoundedInt (ctx : String) (lo hi : Int) : Plist → Except DecodeError Int
   | .int v =>
       if lo ≤ v && v ≤ hi then .ok v
       else .error (.invalidValue ctx s!"integer {v} out of range [{lo}, {hi}]")

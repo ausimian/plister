@@ -1,5 +1,9 @@
-import Plister.Value
-import Plister.Class
+module
+
+public import Plister.Value
+public import Plister.Class
+
+public section
 
 namespace Plister.DSL
 

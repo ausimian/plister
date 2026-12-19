@@ -1,3 +1,7 @@
+module
+
+public section
+
 namespace Plister
 
 /-- Serialized Property List wire format. -/

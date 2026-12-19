@@ -1,4 +1,8 @@
-import Plister
+module
+
+public import Plister
+
+public section
 
 namespace Tests
 

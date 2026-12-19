@@ -1,12 +1,16 @@
-import Plister.Error
-import Plister.Value
-import Plister.Class
-import Plister.Binary.Spec
-import Plister.Binary.Decode
-import Plister.Binary.Encode
-import Plister.Xml.Decode
-import Plister.Xml.Encode
-import Plister.Internal.Cursor
+module
+
+public import Plister.Error
+public import Plister.Value
+public import Plister.Class
+public import Plister.Binary.Spec
+public import Plister.Binary.Decode
+public import Plister.Binary.Encode
+public import Plister.Xml.Decode
+public import Plister.Xml.Encode
+public import Plister.Internal.Cursor
+
+public section
 
 namespace Plister
 

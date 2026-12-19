@@ -1,5 +1,14 @@
-import Plister.Codec
-import Plister.Internal.Iso8601
+module
+
+public import Plister.Codec
+import all Plister.Codec
+public import Plister.Internal.Iso8601
+import all Plister.Internal.Iso8601
+import all Plister.Internal.Cursor
+import all Plister.Binary.Spec
+import all Plister.Value
+
+public section
 
 namespace Plister.Proofs
 

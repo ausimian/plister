@@ -1,8 +1,12 @@
-import Plister.Error
-import Plister.Value
-import Plister.Xml.Lexer
-import Plister.Internal.Base64
-import Plister.Internal.Iso8601
+module
+
+public import Plister.Error
+public import Plister.Value
+public import Plister.Xml.Lexer
+public import Plister.Internal.Base64
+public import Plister.Internal.Iso8601
+
+public section
 
 namespace Plister.Xml
 

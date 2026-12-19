@@ -11,6 +11,11 @@ A pure Lean 4 library for encoding and decoding Apple Property Lists in both **b
 - **Idiomatic Lean 4 ergonomics** — `ToPlist` / `FromPlist` typeclasses, `deriving ToPlist, FromPlist` for structures and inductives, and `plist%` literal syntax.
 - **Kernel-verified proofs (`Plister.Proofs`)** — sorry-free proofs for big-endian integer packing, Apple `bplist00` signed/unsigned 128-bit integer round-trips, Base64 sextet round-trip & length invariants, UTF-16 surrogate pair round-trips, and format auto-detection.
 
+## Requirements
+
+Lean `v4.37.1`. plister is written as Lean modules, so it can be imported both from `module` files
+(`import Plister` or `public import Plister`) and from files that don't use the module system.
+
 ## Quick Start
 
 ```lean
@@ -33,10 +38,10 @@ def sample : Plist := plist% {
   tags: ["lean4", "plist"]
 }
 
--- Encode & auto-detect decode
-#eval do
-  let bin ← encodeBinary sample
-  let decoded ← decode bin
+-- Encode & auto-detect decode (the codecs have distinct error types, so unify them as strings)
+#eval show Except String Bool from do
+  let bin ← (encodeBinary sample).mapError toString
+  let decoded ← (decode bin).mapError toString
   pure (decoded == sample)
 ```
 
